@@ -1,0 +1,16 @@
+feature,importance
+cat__discount_applied_Yes,0.5912386
+cat__gender_Male,0.08754214
+cat__frequency_of_purchases_Weekly,0.0144744525
+cat__shipping_type_Standard,0.014280855
+cat__payment_method_Credit Card,0.012734352
+cat__category_Footwear,0.012367833
+cat__season_Summer,0.012152981
+cat__frequency_of_purchases_Every 3 Months,0.012086989
+cat__shipping_type_Next Day Air,0.012027131
+cat__payment_method_Debit Card,0.011985759
+cat__shipping_type_Express,0.011436786
+num__review_rating,0.011295147
+cat__frequency_of_purchases_Quarterly,0.011001802
+num__purchase_frequency_days,0.011001554
+cat__shipping_type_Free Shipping,0.010911624

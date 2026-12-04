@@ -1,0 +1,22 @@
+{
+  "feature_columns": [
+    "age",
+    "gender",
+    "category",
+    "purchase_amount",
+    "size",
+    "season",
+    "review_rating",
+    "shipping_type",
+    "discount_applied",
+    "previous_purchases",
+    "payment_method",
+    "frequency_of_purchases",
+    "purchase_frequency_days"
+  ],
+  "dropped_columns": [
+    "item_purchased",
+    "color",
+    "location"
+  ]
+}
