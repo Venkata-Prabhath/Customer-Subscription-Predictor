@@ -73,6 +73,12 @@ st.sidebar.info(
     f"**Test ROC-AUC:** {metrics['test_roc_auc']:.3f}\n\n"
     f"**Test Accuracy:** {metrics['test_accuracy']:.1%}"
 )
+st.sidebar.markdown(
+    "<div style='text-align:center; padding:10px; border-radius:8px; "
+    "background-color:rgba(99,110,250,0.12);'>"
+    "👨‍💻 Developed by <b style='color:#636EFA; font-size:1.05em;'>Prabhath</b></div>",
+    unsafe_allow_html=True,
+)
 
 # ------------------------------------------------------------------
 # Option lists from raw data (so the app always matches training data)

@@ -1,5 +1,7 @@
 # 🛍️ Customer Subscription Prediction — End-to-End ML Project
 
+> 👨‍💻 **Developed by [Prabhath](https://github.com/prabhath)** ✨
+
 Predicts whether an e-commerce customer is a **subscribed loyalty member** based on their
 purchase profile (age, spend, frequency, discounts, payment method, etc.), deployed as an
 interactive **Streamlit** app.
